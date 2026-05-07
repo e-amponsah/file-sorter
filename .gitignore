@@ -1,0 +1,5 @@
+.venv/
+venv/
+sorter_log.txt
+pycache/
+*.pyc
