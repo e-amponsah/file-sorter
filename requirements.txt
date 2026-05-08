@@ -1,2 +1,7 @@
 watchdog
 plyer
+pystray
+Pillow
+PyQt6
+mutagen
+rarfile

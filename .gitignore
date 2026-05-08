@@ -3,3 +3,5 @@ venv/
 sorter_log.txt
 pycache/
 *.pyc
+dist/
+build/
